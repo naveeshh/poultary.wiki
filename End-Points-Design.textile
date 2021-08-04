@@ -1,0 +1,19 @@
+/orders
+
+post :-  Post and order
+
+Details in posting an order
+
+1) customer-id
+
+2) customer name
+
+3) product id
+
+4) product name
+
+5) quantity
+
+6) price
+
+
